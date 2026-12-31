@@ -19,6 +19,13 @@ function isValidHttpUrl(value: string | undefined): boolean {
 const supabaseUrl = cleanEnv(import.meta.env.VITE_SUPABASE_URL);
 const supabaseAnonKey = cleanEnv(import.meta.env.VITE_SUPABASE_ANON_KEY);
 
+console.log('[Supabase diagnostic]', {
+  urlExists: Boolean(supabaseUrl),
+  urlValid: isValidHttpUrl(supabaseUrl),
+  keyExists: Boolean(supabaseAnonKey),
+  urlStartsWithHttps: supabaseUrl?.startsWith('https://')
+});
+
 export const isSupabaseConfigured = Boolean(
   isValidHttpUrl(supabaseUrl) &&
     supabaseAnonKey &&
