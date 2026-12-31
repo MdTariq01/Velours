@@ -33,6 +33,15 @@ export const isSupabaseConfigured = Boolean(
     !supabaseAnonKey.includes('your_key_here')
 );
 
+if (import.meta.env.DEV || !isSupabaseConfigured) {
+  console.info('[Velours Supabase]', {
+    supabaseUrlExists: Boolean(supabaseUrl),
+    supabaseUrlValid: isValidHttpUrl(supabaseUrl),
+    supabaseKeyExists: Boolean(supabaseAnonKey),
+    environment: import.meta.env.MODE,
+  });
+}
+
 export const supabase = isSupabaseConfigured
   ? (() => {
       try {
