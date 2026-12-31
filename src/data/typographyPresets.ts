@@ -1,0 +1,95 @@
+import type { TypographyPreset } from '../types/letter';
+
+export const TYPOGRAPHY_PRESETS: TypographyPreset[] = [
+  {
+    id: 'romantic-handwritten',
+    name: 'Romantic Handwritten',
+    description: 'Soft literary serif paired with flowing script',
+    headingFont: "'Playfair Display', Georgia, serif",
+    bodyFont: "'Lora', Georgia, serif",
+    signatureFont: "'Allura', cursive",
+  },
+  {
+    id: 'classic-literary',
+    name: 'Classic Literary',
+    description: 'Timeless bookish proportions and warm ink',
+    headingFont: "'EB Garamond', Georgia, serif",
+    bodyFont: "'Libre Baskerville', Georgia, serif",
+    signatureFont: "'Parisienne', cursive",
+  },
+  {
+    id: 'elegant-editorial',
+    name: 'Elegant Editorial',
+    description: 'High-contrast display serif with clean readability',
+    headingFont: "'DM Serif Display', Georgia, serif",
+    bodyFont: "'Lora', Georgia, serif",
+    signatureFont: "'Sacramento', cursive",
+  },
+  {
+    id: 'vintage-correspondence',
+    name: 'Vintage Correspondence',
+    description: 'Heirloom stationery feel with delicate script',
+    headingFont: "'Cormorant Garamond', Georgia, serif",
+    bodyFont: "'EB Garamond', Georgia, serif",
+    signatureFont: "'Dancing Script', cursive",
+  },
+  {
+    id: 'modern-minimal',
+    name: 'Modern Minimal',
+    description: 'Clean contemporary sans with a warm personal sign-off',
+    headingFont: "'DM Sans', sans-serif",
+    bodyFont: "'Inter', sans-serif",
+    signatureFont: "'Caveat', cursive",
+  },
+  {
+    id: 'cozy-journal',
+    name: 'Cozy Journal',
+    description: 'Intimate notebook rhythm with natural handwriting',
+    headingFont: "'Lora', Georgia, serif",
+    bodyFont: "'Lora', Georgia, serif",
+    signatureFont: "'Patrick Hand', cursive",
+  },
+  {
+    id: 'playful-pastel',
+    name: 'Playful Pastel',
+    description: 'Lighthearted scrapbook charm and airy spacing',
+    headingFont: "'Playfair Display', Georgia, serif",
+    bodyFont: "'DM Sans', sans-serif",
+    signatureFont: "'Caveat', cursive",
+  },
+  {
+    id: 'dark-academia',
+    name: 'Dark Academia',
+    description: 'Candlelit library serif with formal calligraphy',
+    headingFont: "'Cormorant Garamond', Georgia, serif",
+    bodyFont: "'Libre Baskerville', Georgia, serif",
+    signatureFont: "'Allura', cursive",
+  },
+];
+
+export const FONT_OPTIONS = {
+  heading: [
+    { label: 'Playfair Display', value: "'Playfair Display', Georgia, serif" },
+    { label: 'Cormorant Garamond', value: "'Cormorant Garamond', Georgia, serif" },
+    { label: 'DM Serif Display', value: "'DM Serif Display', Georgia, serif" },
+    { label: 'EB Garamond', value: "'EB Garamond', Georgia, serif" },
+    { label: 'Lora', value: "'Lora', Georgia, serif" },
+    { label: 'DM Sans', value: "'DM Sans', sans-serif" },
+  ],
+  body: [
+    { label: 'Lora', value: "'Lora', Georgia, serif" },
+    { label: 'EB Garamond', value: "'EB Garamond', Georgia, serif" },
+    { label: 'Libre Baskerville', value: "'Libre Baskerville', Georgia, serif" },
+    { label: 'Cormorant Garamond', value: "'Cormorant Garamond', Georgia, serif" },
+    { label: 'DM Sans', value: "'DM Sans', sans-serif" },
+    { label: 'Inter', value: "'Inter', sans-serif" },
+  ],
+  signature: [
+    { label: 'Allura', value: "'Allura', cursive" },
+    { label: 'Caveat', value: "'Caveat', cursive" },
+    { label: 'Parisienne', value: "'Parisienne', cursive" },
+    { label: 'Dancing Script', value: "'Dancing Script', cursive" },
+    { label: 'Sacramento', value: "'Sacramento', cursive" },
+    { label: 'Patrick Hand', value: "'Patrick Hand', cursive" },
+  ],
+};
