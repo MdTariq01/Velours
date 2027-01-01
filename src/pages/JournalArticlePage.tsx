@@ -49,6 +49,7 @@ export const JournalArticlePage: React.FC = () => {
     '@type': 'BlogPosting',
     headline: article.title,
     description: article.description,
+    image: 'https://velours-five.vercel.app/og-image.svg',
     datePublished: article.publishedAt,
     dateModified: article.updatedAt,
     author: {
