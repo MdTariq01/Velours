@@ -159,16 +159,29 @@ export const TermsPage: React.FC = () => (
 
 export const ContactPage: React.FC = () => {
   const [sent, setSent] = useState(false);
+  const [name, setName] = useState('');
+  const [email, setEmail] = useState('');
+  const [message, setMessage] = useState('');
+
   return (
     <InfoLayout title="Contact" subtitle="Get in Touch">
       <p>
         Have a thought, suggestion, or collaboration in mind? Reach us directly at{' '}
-        <span className="font-medium text-[#332923]">{BRAND.email}</span> or send a note below.
+        <a
+          href={`mailto:${BRAND.email}`}
+          className="font-medium text-[#A64D58] hover:underline"
+        >
+          {BRAND.email}
+        </a>{' '}
+        or send a note below.
       </p>
       {!sent ? (
         <form
           onSubmit={(e) => {
             e.preventDefault();
+            const subject = encodeURIComponent(`Velours Contact from ${name}`);
+            const body = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
+            window.location.href = `mailto:${BRAND.email}?subject=${subject}&body=${body}`;
             setSent(true);
           }}
           className="space-y-4 pt-2 max-w-lg"
@@ -176,18 +189,24 @@ export const ContactPage: React.FC = () => {
           <input
             type="text"
             required
+            value={name}
+            onChange={(e) => setName(e.target.value)}
             placeholder="Your name"
             className="w-full px-3.5 py-2.5 text-sm rounded border border-[#E8D9C5] bg-white focus:outline-none focus:border-[#A64D58]"
           />
           <input
             type="email"
             required
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
             placeholder="Your email"
             className="w-full px-3.5 py-2.5 text-sm rounded border border-[#E8D9C5] bg-white focus:outline-none focus:border-[#A64D58]"
           />
           <textarea
             required
             rows={4}
+            value={message}
+            onChange={(e) => setMessage(e.target.value)}
             placeholder="Your message…"
             className="w-full px-3.5 py-2.5 text-sm rounded border border-[#E8D9C5] bg-white focus:outline-none focus:border-[#A64D58]"
           />
@@ -200,7 +219,8 @@ export const ContactPage: React.FC = () => {
         </form>
       ) : (
         <div className="p-4 rounded border border-[#526B59]/30 bg-[#EFF3EC] text-sm text-[#2E352F] max-w-lg">
-          Thank you for your note! We&apos;ll be in touch soon.
+          Thank you for your note! Your email client has been opened to send to{' '}
+          <span className="font-medium">{BRAND.email}</span>.
         </div>
       )}
     </InfoLayout>

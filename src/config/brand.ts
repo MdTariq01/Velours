@@ -3,5 +3,5 @@ export const BRAND = {
   tagline: 'Digital Letter Atelier',
   statement:
     'Crafted for the words that deserve to be held, unfolded, and remembered.',
-  email: 'hello@velours.atelier',
+  email: 'officialmdtariq01@gmail.com',
 } as const;
