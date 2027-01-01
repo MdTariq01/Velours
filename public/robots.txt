@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /preview
+Disallow: /open/
+Disallow: /bouquet/demo
+
+Sitemap: https://velours-five.vercel.app/sitemap.xml
