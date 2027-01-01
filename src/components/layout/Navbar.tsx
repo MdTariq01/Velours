@@ -11,6 +11,7 @@ export const Navbar: React.FC = () => {
     { to: '/', label: 'Home' },
     { to: '/templates', label: 'Explore Templates' },
     { to: '/bouquet/create', label: 'Digital Bouquet' },
+    { to: '/journal', label: 'Journal' },
     { to: '/about', label: 'About' },
   ];
 

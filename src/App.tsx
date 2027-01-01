@@ -10,6 +10,8 @@ import { PreviewPage } from './pages/PreviewPage';
 import { RecipientPage } from './pages/RecipientPage';
 import { BouquetCreatePage } from './pages/BouquetCreatePage';
 import { BouquetRecipientPage } from './pages/BouquetRecipientPage';
+import { JournalPage } from './pages/JournalPage';
+import { JournalArticlePage } from './pages/JournalArticlePage';
 import { SeoHead } from './components/seo/SeoHead';
 import {
   AboutPage,
@@ -39,6 +41,11 @@ const ROUTE_SEO: Record<string, { title: string; description: string; noIndex?: 
     title: 'Digital Bouquet Atelier — Velours',
     description:
       'Arrange an illustrated botanical bouquet with roses, peonies, anemones, wrapping paper, and a ribbon bow, paired with a personal letter.',
+  },
+  '/journal': {
+    title: 'The Velours Journal — Letter Writing & Creative Expression',
+    description:
+      'Essays, guides, and inspiration on letter writing, relationships, occasions, and digital correspondence.',
   },
   '/about': {
     title: 'About — Velours',
@@ -109,6 +116,8 @@ const AppShell: React.FC = () => {
           <Route path="/bouquet/create" element={<BouquetCreatePage />} />
           <Route path="/bouquet/:shareId" element={<BouquetRecipientPage />} />
           <Route path="/bouquet/demo" element={<BouquetRecipientPage />} />
+          <Route path="/journal" element={<JournalPage />} />
+          <Route path="/journal/:slug" element={<JournalArticlePage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/terms" element={<TermsPage />} />

@@ -27,6 +27,7 @@ export const Footer: React.FC = () => {
           <Link to="/" className="block text-[#49352F]/85 hover:text-[#A64D58]">Home</Link>
           <Link to="/templates" className="block text-[#49352F]/85 hover:text-[#A64D58]">Templates</Link>
           <Link to="/create" className="block text-[#49352F]/85 hover:text-[#A64D58]">Write a Letter</Link>
+          <Link to="/journal" className="block text-[#49352F]/85 hover:text-[#A64D58]">Journal</Link>
           <Link to="/open/demo" className="block text-[#49352F]/85 hover:text-[#A64D58]">3D Opening Demo</Link>
         </div>
 
