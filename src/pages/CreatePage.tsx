@@ -88,25 +88,25 @@ export const CreatePage: React.FC = () => {
     <div className="min-h-screen bg-[#F5EFE5] pb-16">
       {/* Studio Top Bar */}
       <div className="border-b border-[#E8D9C5] bg-[#FAF7F2]/90 backdrop-blur-xs sticky top-16 z-30">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-3">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 min-h-14 py-2 flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 sm:gap-3">
             <h1 className="text-sm font-medium text-[#332923]">Letter Studio</h1>
-            <span className="inline-flex items-center gap-1 text-xs text-[#8B8177]">
+            <span className="inline-flex items-center gap-1 text-xs text-[#8B8177]" title={saveStatus === 'saving' ? 'Saving…' : 'Saved locally'}>
               {saveStatus === 'saving' ? (
                 <>
                   <Loader2 className="w-3 h-3 animate-spin" />
-                  Saving…
+                  <span className="hidden sm:inline">Saving…</span>
                 </>
               ) : (
                 <>
                   <Check className="w-3 h-3 text-[#526B59]" />
-                  Saved locally
+                  <span className="hidden sm:inline">Saved locally</span>
                 </>
               )}
             </span>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2">
             {/* Mobile toggle */}
             <div className="lg:hidden inline-flex rounded-full border border-[#E8D9C5] bg-white p-0.5">
               <button
@@ -169,18 +169,18 @@ export const CreatePage: React.FC = () => {
             </Link>
             <Link
               to="/open/demo"
-              className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-[#49352F]/25 text-xs font-medium text-[#332923] hover:bg-white transition-colors"
+              className="inline-flex items-center gap-1 px-2.5 sm:px-4 py-1.5 rounded-full border border-[#49352F]/25 text-[11px] sm:text-xs font-medium text-[#332923] hover:bg-white transition-colors"
             >
               <MailOpen className="w-3.5 h-3.5" />
-              3D Demo
+              <span className="hidden xs:inline sm:inline">Demo</span>
             </Link>
             <button
               type="button"
               onClick={handleShare}
-              className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#A64D58] text-white text-xs font-medium hover:bg-[#923F4A] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-full bg-[#A64D58] text-white text-[11px] sm:text-xs font-medium hover:bg-[#923F4A] transition-colors cursor-pointer"
             >
               <Share2 className="w-3.5 h-3.5" />
-              Save & Share
+              Share
             </button>
           </div>
         </div>
