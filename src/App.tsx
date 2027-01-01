@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { LetterProvider } from './context/LetterContext';
 import { Navbar } from './components/layout/Navbar';
@@ -24,6 +24,10 @@ const AppShell: React.FC = () => {
     pathname.startsWith('/open/') ||
     pathname === '/preview' ||
     (pathname.startsWith('/bouquet/') && pathname !== '/bouquet/create');
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [pathname]);
 
   return (
     <div className="min-h-screen flex flex-col">

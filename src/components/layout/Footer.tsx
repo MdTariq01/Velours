@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
 
       <div className="max-w-7xl mx-auto mt-10 pt-6 border-t border-[#E8D9C5]/70 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#8B8177]">
         <span>© {new Date().getFullYear()} {BRAND.name}. All rights reserved.</span>
-        <span>Phase 1 — Local browser drafts</span>
+        <span>Made with 💓 by Tariq</span>
       </div>
     </footer>
   );
