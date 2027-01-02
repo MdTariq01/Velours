@@ -85,7 +85,7 @@ export const CreatePage: React.FC = () => {
   }, [draft.id, draft.updatedAt]);
 
   return (
-    <div className="min-h-screen bg-[#F5EFE5] pb-16">
+    <div className="min-h-screen bg-[#F5EFE5] pb-16 overflow-x-hidden">
       {/* Studio Top Bar */}
       <div className="border-b border-[#E8D9C5] bg-[#FAF7F2]/90 backdrop-blur-xs sticky top-16 z-30">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 min-h-14 py-2 flex flex-wrap items-center justify-between gap-2">
@@ -190,7 +190,7 @@ export const CreatePage: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-6">
         <div className="grid lg:grid-cols-[1.05fr_1fr] gap-8 items-start">
           {/* Left: Editor & Customization */}
-          <div className={`space-y-6 ${mobileView === 'preview' ? 'hidden lg:block' : ''}`}>
+          <div className={`min-w-0 space-y-6 ${mobileView === 'preview' ? 'hidden lg:block' : ''}`}>
             {/* Quick Template Switcher */}
             <div className="flex items-center justify-between gap-3 p-3.5 rounded-md border border-[#E8D9C5] bg-white/70">
               <div>
@@ -348,7 +348,7 @@ export const CreatePage: React.FC = () => {
 
           {/* Right: Live Preview */}
           <div
-            className={`lg:sticky lg:top-36 ${
+            className={`min-w-0 lg:sticky lg:top-36 ${
               mobileView === 'edit' ? 'hidden lg:block' : ''
             }`}
           >
